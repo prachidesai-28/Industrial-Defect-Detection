@@ -1,0 +1,5 @@
+Method,Mean_Brightness,Brightness_Variation,Contrast,Clipped_Percent,Noise,SSIM_To_Original,Median_Defect_CNR,Median_CNR_Ratio,Defects_Weakened_Percent,Defects_Strengthened_Percent
+original,110.22,4.664,48.563,3.836,2.68,1.0,0.555,1.0,0.0,0.0
+hist_eq,132.964,0.818,73.116,5.235,9.755,0.544,0.51,0.937,31.161,14.149
+clahe,118.472,3.714,56.268,3.832,5.058,0.893,0.548,0.973,18.68,11.129
+gamma,121.834,2.866,49.123,3.882,2.765,0.938,0.567,1.008,3.975,3.895

@@ -1,0 +1,5 @@
+Setting,Median_Defect_Pixels,Smallest_Defect_Pixels,Images_Defect_Vanished,Images_Defect_Under_16px_Wide,Separate_Regions,Regions_Lost
+original,13751.0,323,0,2,1888,0
+224x224,773.5,19,0,224,1888,0
+256x256,1014.0,24,0,169,1888,0
+512x512,4050.5,101,0,19,1888,0

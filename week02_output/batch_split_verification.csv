@@ -1,0 +1,10 @@
+Check,Result,Status,Note
+Real manufacturing batch IDs in the dataset,0,NOT AVAILABLE,MVTec AD publishes no batch information
+Batches found in more than one partition,Cannot be tested,NOT VERIFIABLE,This split must not be described as batch-disjoint
+Similarity groups found in more than one partition,0,PASS,22 groups of look-alike images; these are not batches
+Images listed more than once,0,PASS,
+Identical files in more than one partition,0,PASS,
+Product and class combinations missing from a partition,0,PASS,88 combinations checked
+train share,69.67%,PASS,target 70%
+validation share,15.17%,PASS,target 15%
+test share,15.17%,PASS,target 15%
