@@ -1,0 +1,74 @@
+Product_Category,Defect_Class,Defect_Description,Images,Masks,Median_Defect_Area_Percent
+bottle,broken_large,Large breakage of the bottle rim,20,20,11.867
+bottle,broken_small,Small chip or breakage of the bottle rim,22,22,2.437
+bottle,contamination,Foreign matter inside or on the bottle,21,21,7.248
+cable,bent_wire,Copper strands bent out of the conductor,13,13,3.599
+cable,cable_swap,Inner cable of the wrong colour in a position,12,12,5.818
+cable,combined,More than one cable defect in the same image,11,11,4.766
+cable,cut_inner_insulation,Cut in the coloured inner insulation,14,14,3.098
+cable,cut_outer_insulation,Cut in the outer insulation,10,10,1.255
+cable,missing_cable,One or more inner cables missing,12,12,7.397
+cable,missing_wire,Copper strands missing from a conductor,10,10,1.796
+cable,poke_insulation,Puncture damage in the insulation,10,10,2.821
+capsule,crack,Capsule shell cracked open,23,23,0.304
+capsule,faulty_imprint,Printed text missing or misprinted,22,22,0.278
+capsule,poke,Capsule shell punctured,21,21,0.225
+capsule,scratch,Scratches on the capsule shell,23,23,0.635
+capsule,squeeze,Capsule deformed by squeezing,20,20,2.758
+carpet,color,Discoloured patch,19,19,1.57
+carpet,cut,Cut through the weave,17,17,4.346
+carpet,hole,Hole in the weave,17,17,1.836
+carpet,metal_contamination,Metal fragment on the surface,17,17,0.39
+carpet,thread,Loose thread on the surface,19,19,0.636
+grid,bent,Mesh strands bent,12,12,0.986
+grid,broken,Mesh strands broken,12,12,0.508
+grid,glue,Glue residue on the mesh,11,11,0.489
+grid,metal_contamination,Metal fragment on the mesh,11,11,0.405
+grid,thread,Thread lying across the mesh,11,11,1.581
+hazelnut,crack,Shell cracked open,18,18,4.7
+hazelnut,cut,Cut in the shell,17,17,0.786
+hazelnut,hole,Hole in the shell,18,18,1.236
+hazelnut,print,White print marks on the shell,17,17,2.436
+leather,color,Discoloured patch,19,19,0.248
+leather,cut,Cut in the surface,19,19,0.379
+leather,fold,Fold or crease,17,17,1.677
+leather,glue,Glue residue on the surface,19,19,0.673
+leather,poke,Small puncture,18,18,0.227
+metal_nut,bent,Edge or tooth of the nut bent,25,25,1.873
+metal_nut,color,Colour stain on the metal,22,22,2.09
+metal_nut,flip,Nut lying upside down (orientation error),23,23,48.173
+metal_nut,scratch,Scratches on the metal,23,23,5.536
+pill,color,Colour stain on the pill,25,25,0.173
+pill,combined,More than one pill defect in the same image,17,17,1.488
+pill,contamination,Foreign matter on the pill,21,21,0.89
+pill,crack,Crack or chip in the pill,26,26,0.671
+pill,faulty_imprint,Embossed imprint damaged or wrong,19,19,2.292
+pill,pill_type,Pill of a different type (spots or speckles differ),9,9,40.871
+pill,scratch,Scratch on the pill surface,24,24,1.166
+screw,manipulated_front,Screw tip damaged,24,24,0.299
+screw,scratch_head,Scratch on the screw head,24,24,0.248
+screw,scratch_neck,Scratch on the screw neck,25,25,0.305
+screw,thread_side,Thread damage seen at the side,23,23,0.26
+screw,thread_top,Thread damage at the top of the thread,23,23,0.517
+tile,crack,Crack through the tile,17,17,2.098
+tile,glue_strip,Transparent glue strip on the tile,18,18,9.154
+tile,gray_stroke,Dark grey stroke on the tile,16,16,4.244
+tile,oil,Oil stain on the tile,18,18,14.037
+tile,rough,"Abraded, roughened surface",15,15,12.365
+toothbrush,defective,Bristle defect (dataset gives no finer type),30,30,1.078
+transistor,bent_lead,Lead bent,10,10,1.028
+transistor,cut_lead,Lead cut short,10,10,1.48
+transistor,damaged_case,Transistor case damaged,10,10,2.307
+transistor,misplaced,Transistor out of position or absent,10,10,40.455
+wood,color,Colour stain on the wood,8,8,2.966
+wood,combined,More than one wood defect in the same image,11,11,4.558
+wood,hole,Hole in the wood,10,10,1.035
+wood,liquid,Liquid stain,10,10,4.793
+wood,scratch,Scratches on the wood,21,21,2.755
+zipper,broken_teeth,Zipper teeth broken,19,19,1.504
+zipper,combined,More than one zipper defect in the same image,16,16,3.407
+zipper,fabric_border,Damage at the fabric edge,17,17,1.844
+zipper,fabric_interior,Damage inside the fabric area,16,16,1.976
+zipper,rough,Zipper teeth roughened,17,17,4.154
+zipper,split_teeth,Zipper teeth separated,18,18,3.068
+zipper,squeezed_teeth,Zipper teeth squeezed out of shape,16,16,1.481

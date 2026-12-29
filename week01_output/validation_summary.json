@@ -1,0 +1,47 @@
+{
+  "kaggle_url": "https://www.kaggle.com/datasets/ipythonx/mvtec-ad",
+  "images": 5354,
+  "normal": 4096,
+  "defective": 1258,
+  "categories": 15,
+  "defect_classes": 73,
+  "distinct_defect_names": 48,
+  "mask_files": 1258,
+  "masks_available": 1258,
+  "defective_with_mask": 1258,
+  "orphan_masks": [],
+  "mask_formats": {
+    "PNG L": 1258
+  },
+  "batches": 0,
+  "batch_evidence": {
+    "image_or_folder_names": [],
+    "png_text_fields": [],
+    "documents": [],
+    "documents_checked": 32,
+    "images_checked": 5354
+  },
+  "exact_duplicates": 0,
+  "near_duplicate_pairs": 29,
+  "closest_pair_by_category": {
+    "bottle": 1.531,
+    "cable": 14.322,
+    "capsule": 1.061,
+    "carpet": 17.416,
+    "grid": 14.308,
+    "hazelnut": 2.444,
+    "leather": 3.512,
+    "metal_nut": 3.546,
+    "pill": 0.85,
+    "screw": 2.426,
+    "tile": 2.5,
+    "toothbrush": 1.636,
+    "transistor": 4.097,
+    "wood": 6.098,
+    "zipper": 3.259
+  },
+  "pending": 0,
+  "issue_counts": {},
+  "organized_files": 6644,
+  "organized_size_mismatches": []
+}

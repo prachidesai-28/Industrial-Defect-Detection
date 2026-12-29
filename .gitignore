@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large image data: rebuilt by the scripts, never uploaded
+week01_output/organized_dataset/
+data/raw/
+data/processed/
+*.zip
+
+# Leftover copies from unzipping
+week01_package/
+week02_update/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+kaggle.json
+.kaggle/
+access_token
+.env
+.env.*
+*.key
+*.pem

@@ -1,0 +1,12 @@
+# Week 01
+kagglehub
+numpy
+pandas
+Pillow
+openpyxl
+python-docx
+# Week 02
+opencv-python-headless
+albumentations>=2.0,<3
+matplotlib
+reportlab

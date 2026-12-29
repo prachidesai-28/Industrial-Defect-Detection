@@ -1,0 +1,16 @@
+Product_Category,Batch_ID,Images,Normal,Defective
+bottle,Not Provided,292,229,63
+cable,Not Provided,374,282,92
+capsule,Not Provided,351,242,109
+carpet,Not Provided,397,308,89
+grid,Not Provided,342,285,57
+hazelnut,Not Provided,501,431,70
+leather,Not Provided,369,277,92
+metal_nut,Not Provided,335,242,93
+pill,Not Provided,434,293,141
+screw,Not Provided,480,361,119
+tile,Not Provided,347,263,84
+toothbrush,Not Provided,102,72,30
+transistor,Not Provided,313,273,40
+wood,Not Provided,326,266,60
+zipper,Not Provided,391,272,119
