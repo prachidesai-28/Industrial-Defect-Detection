@@ -17,6 +17,7 @@ RESIZED, LIGHTING = DATA / "processed" / "resized", DATA / "processed" / "lighti
 AUGMENTED, MASKS = DATA / "processed" / "augmented", DATA / "processed" / "masks"
 SPLITS = DATA / "splits"
 OUT = PROJECT / "week02_output"
+REVIEW = PROJECT / "review_output"                           # similarity and leakage reports
 
 # ---------- Settings you may change ----------
 SEED = 42
@@ -31,6 +32,7 @@ WORKERS = min(8, os.cpu_count() or 2)
 INTERP = {"bilinear": cv2.INTER_LINEAR, "bicubic": cv2.INTER_CUBIC, "area": cv2.INTER_AREA}
 
 OUT.mkdir(parents=True, exist_ok=True)
+REVIEW.mkdir(parents=True, exist_ok=True)
 logging.basicConfig(level=logging.INFO, format="%(asctime)s  %(message)s", datefmt="%H:%M:%S",
                     handlers=[logging.StreamHandler(sys.stdout),
                               logging.FileHandler(OUT / "week02.log", encoding="utf-8")])

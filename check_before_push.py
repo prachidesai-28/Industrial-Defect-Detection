@@ -11,7 +11,7 @@ import sys
 MAX_MB = 25
 NAMES = re.compile(r"(^|/)(kaggle\.json|access_token|\.env(\..+)?|id_rsa|id_ed25519|.+\.(pem|key|p12))$", re.I)
 DATA = re.compile(r"(^|/)(organized_dataset|data/raw|data/processed|\.venv|venv)/", re.I)
-ALLOWED = re.compile(r"^(week01_output|week02_output)/[^/]+\.png$")          # sample charts only
+ALLOWED = re.compile(r"^(week01_output|week02_output|review_output)/[^/]+\.png$")          # sample charts only
 SECRET = re.compile(rb"(gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|KGAT_[A-Za-z0-9]{20,}|"
                     rb"\"key\"\s*:\s*\"[0-9a-f]{32}\"|KAGGLE_(KEY|API_TOKEN)\s*=\s*[\"']?[A-Za-z0-9_]{20,}|"
                     rb"-----BEGIN [A-Z ]*PRIVATE KEY-----|AKIA[0-9A-Z]{16})")

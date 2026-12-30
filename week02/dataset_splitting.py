@@ -1,43 +1,17 @@
-"""PHASE 6 - Train / validation / test partitions (70 / 15 / 15).
+"""PHASE 6 (updated after review) - Train / validation / test partitions (70 / 15 / 15).
 
-If the manifest has real Batch_ID values, every batch is kept in one partition.
-MVTec AD has none, so no batch-disjoint claim is made. Instead, look-alike images found in
-Week 01 are kept together. These "similarity groups" are NOT manufacturing batches.
-Run alone:  python week02/dataset_splitting.py
+  * Real batch IDs in the manifest      -> batch_splitting.py is used (batch-disjoint).
+  * No batch IDs (MVTec AD, today)      -> similarity-group splitting: images that look alike
+                                           stay in one partition. This is not batch-disjoint.
+Run alone:  python week02/dataset_splitting.py     (after similarity_analysis.py)
 """
 import numpy as np
 import pandas as pd
 
-from common import OUT, SEED, SPLITS, WEEK01, load_manifest, log
+import batch_splitting
+from common import OUT, REVIEW, SEED, SPLITS, load_manifest, log
 
 PARTS, SHARE = ("train", "validation", "test"), np.array([0.70, 0.15, 0.15])
-NO_BATCH = "Not Provided"
-
-
-def make_groups(m):
-    """Images that must stay together: the same real batch, or a Week 01 near-duplicate pair."""
-    parent = {i: i for i in m.Image_ID}
-
-    def find(x):
-        while parent[x] != x:
-            parent[x] = parent[parent[x]]; x = parent[x]
-        return x
-    f = WEEK01 / "near_duplicates.csv"
-    pairs = pd.read_csv(f) if f.is_file() else pd.DataFrame(columns=["Image_ID_A", "Image_ID_B"])
-    if not f.is_file():
-        log.warning("near_duplicates.csv not found: look-alike images will not be grouped")
-    for a, b in zip(pairs.Image_ID_A, pairs.Image_ID_B):
-        if a in parent and b in parent:
-            parent[find(a)] = find(b)
-    look = m.Image_ID.map(find)                       # look-alike groups, before batches are added
-    size = look.map(look.value_counts())
-    names = {r: f"SIM_{n:03d}" for n, r in enumerate(sorted(look[size > 1].unique()), 1)}
-    for _, ids in m[m.Batch_ID != NO_BATCH].groupby(["Product_Category", "Batch_ID"]).Image_ID:
-        ids = list(ids)
-        for b in ids[1:]:
-            parent[find(b)] = find(ids[0])
-    root = m.Image_ID.map(find)
-    return root, look.map(names).fillna("")
 
 
 def target_counts(n):
@@ -46,71 +20,75 @@ def target_counts(n):
     return np.array([n - 2 * v, v, v])
 
 
-def split(m, seed=SEED):
-    """Balance every product + defect class. Groups are placed first, then single images."""
-    rng = np.random.default_rng(seed)
-    m = m.copy()
-    root, m["Similarity_Group"] = make_groups(m)
+def group_split(m, group_col="Similarity_Group_ID", seed=SEED):
+    """Group-aware, stratified split. Groups with several images are placed first, largest first,
+    where their classes are most needed. Single images then fill each class up to its target."""
+    rng, m = np.random.default_rng(seed), m.copy()
     want = {k: target_counts(n) for k, n in m.Class_Key.value_counts().items()}
     have = {k: np.zeros(3, int) for k in want}
-    part, size = {}, root.value_counts()
-    for r in size[size > 1].index:                                   # largest groups first
-        counts = m.Class_Key[root == r].value_counts()
-        score = sum(n * (want[k] - have[k]) / want[k].clip(1) for k, n in counts.items())
-        p = int(np.argmax(score)); part[r] = p
+    size, part = m[group_col].value_counts(), {}
+    members = dict(tuple(m.groupby(group_col).Class_Key))
+    for g in sorted(size[size > 1].index, key=lambda x: (-size[x], x)):
+        counts = members[g].value_counts()
+        p = int(np.argmax(sum(n * (want[k] - have[k]) / want[k].clip(1) for k, n in counts.items())))
+        part[g] = p
         for k, n in counts.items():
             have[k][p] += n
-    for k, g in m[~root.isin(part)].groupby("Class_Key"):
-        ids = rng.permutation(g.Image_ID.to_numpy())
+    for k, g in m[~m[group_col].isin(part)].groupby("Class_Key"):
+        ids = rng.permutation(g[group_col].to_numpy())
         need = (want[k] - have[k]).clip(0)
-        need[0] += len(ids) - need.sum()                              # any difference goes to train
+        need[0] += len(ids) - need.sum()                             # any difference goes to train
         while need[0] < 0:
             need[int(np.argmax(need))] -= 1; need[0] += 1
-        for i, p in zip(ids, np.repeat([0, 1, 2], need)):
-            part[i] = int(p)
-    m["Partition"] = [PARTS[part[r]] for r in root]
-    m["_group"] = root
+        part.update({i: int(p) for i, p in zip(ids, np.repeat([0, 1, 2], need))})
+    m["Partition"] = m[group_col].map(part).map(dict(enumerate(PARTS)))
     return m
 
 
 def verify(m):
-    """Test the finished split. Batch separation passes only if there is batch evidence."""
-    real, rows = m[m.Batch_ID != NO_BATCH], []
+    """Short check of the finished split. leakage_verification.py does the full one."""
+    rows = []
 
     def add(check, result, status, note=""):
         rows.append(dict(Check=check, Result=result, Status=status, Note=note))
-    n_b = real.groupby(["Product_Category", "Batch_ID"]).ngroups if len(real) else 0
-    add("Real manufacturing batch IDs in the dataset", n_b, "INFO" if n_b else "NOT AVAILABLE",
-        "" if n_b else "MVTec AD publishes no batch information")
-    if n_b:
-        leak = int((real.groupby(["Product_Category", "Batch_ID"]).Partition.nunique() > 1).sum())
-        full = len(real) == len(m)
-        add("Batches found in more than one partition", leak, "FAIL" if leak else ("PASS" if full else "PARTIAL"),
-            "" if full else f"{len(m) - len(real)} images have no batch ID")
+    real = m[m.Batch_ID != batch_splitting.NOT_PROVIDED]
+    add("Real manufacturing batch IDs in the dataset", real.Batch_ID.nunique(), "INFO" if len(real) else "NOT AVAILABLE",
+        "" if len(real) else "MVTec AD publishes no batch information")
+    if len(real):
+        n = int((real.groupby("Batch_ID").Partition.nunique() > 1).sum())
+        add("Batches found in more than one partition", n, "FAIL" if n else "PASS")
     else:
-        add("Batches found in more than one partition", "Cannot be tested", "NOT VERIFIABLE",
-            "This split must not be described as batch-disjoint")
-    leak = int((m[m.Similarity_Group != ""].groupby("Similarity_Group").Partition.nunique() > 1).sum())
-    add("Similarity groups found in more than one partition", leak, "FAIL" if leak else "PASS",
-        f"{m[m.Similarity_Group != ''].Similarity_Group.nunique()} groups of look-alike images; these are not batches")
-    d = int(m.Image_ID.duplicated().sum())
-    add("Images listed more than once", d, "FAIL" if d else "PASS")
-    x = int((m.groupby("SHA256").Partition.nunique() > 1).sum())
-    add("Identical files in more than one partition", x, "FAIL" if x else "PASS")
+        add("Batches found in more than one partition", "Cannot be tested", "NOT VERIFIABLE", "This split must not be described as batch-disjoint")
+    g = m.groupby("Similarity_Group_ID").Partition.nunique()
+    add("Similarity groups found in more than one partition", int((g > 1).sum()), "FAIL" if (g > 1).any() else "PASS",
+        f"{(m.Similarity_Group_ID.value_counts() > 1).sum()} groups with 2 or more images; these are not batches")
+    d = int(m.Image_ID.duplicated().sum()); add("Images listed more than once", d, "FAIL" if d else "PASS")
     miss = int((m.groupby("Class_Key").Partition.nunique() < 3).sum())
     add("Product and class combinations missing from a partition", miss, "FAIL" if miss else "PASS", f"{m.Class_Key.nunique()} combinations checked")
     for p, t in zip(PARTS, SHARE):
-        s = float((m.Partition == p).mean())
-        add(f"{p} share", f"{100 * s:.2f}%", "PASS" if abs(s - t) < 0.01 else "WARNING",
-            f"target {t:.0%}" + ("" if abs(s - t) < 0.01 else "; whole groups cannot always be divided exactly"))
+        s = float((m.Partition == p).mean()); ok = abs(s - t) < 0.01
+        add(f"{p} share", f"{100 * s:.2f}%", "PASS" if ok else "WARNING",
+            f"target {t:.0%}" + ("; small classes are rounded and groups are never divided" if ok else "; whole groups cannot always be divided exactly"))
     return pd.DataFrame(rows)
 
 
 def run(manifest):
-    m = split(manifest)
+    f = REVIEW / "similarity_groups_by_image.csv"
+    if not f.is_file():
+        raise RuntimeError("Similarity groups not found. Run: python week02/similarity_analysis.py")
+    m = manifest.merge(pd.read_csv(f)[["Image_ID", "Similarity_Group_ID", "Similarity_Group_Size"]], on="Image_ID", how="left", validate="1:1")
+    if m.Similarity_Group_ID.isna().any():
+        raise RuntimeError("Some images have no similarity group. Run similarity_analysis.py again.")
+    if (m.Batch_ID != batch_splitting.NOT_PROVIDED).any():
+        log.info("Real batch IDs found: using batch-disjoint splitting")
+        m = batch_splitting.batch_disjoint_split(m)
+        batch_splitting.batch_leakage_report(m).to_csv(REVIEW / "batch_leakage_verification_report.csv", index=False)
+    else:
+        log.info("No manufacturing batch IDs: using similarity-group splitting (not batch-disjoint)")
+        m = group_split(m)
     v = verify(m)
     cols = ["Image_ID", "Image_Path", "Mask_Path", "Product_Category", "Defect_Class", "Class_Key", "Batch_ID",
-            "Similarity_Group", "Split", "Partition"]
+            "Similarity_Group_ID", "Similarity_Group_Size", "Split", "Partition"]
     t = m[cols].rename(columns={"Split": "Original_MVTec_Split"})
     SPLITS.mkdir(parents=True, exist_ok=True)
     t.to_csv(SPLITS / "all_partitions.csv", index=False)

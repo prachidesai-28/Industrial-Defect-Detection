@@ -32,11 +32,11 @@ def table(head, rows, widths):
     return KeepTogether([t, Spacer(1, 9)]) if len(rows) < 25 else t
 
 
-def picture(name, width=17, max_h=22):
-    w, h = PILImage.open(OUT / name).size
+def picture(name, width=17, max_h=22, folder=OUT):
+    w, h = PILImage.open(folder / name).size
     k = min(width / w, max_h / h)
     small = BytesIO()                                         # JPEG copy, so the PDF stays small
-    PILImage.open(OUT / name).convert("RGB").save(small, "JPEG", quality=88)
+    PILImage.open(folder / name).convert("RGB").save(small, "JPEG", quality=88)
     small.seek(0)
     return Image(small, w * k * cm, h * k * cm)
 
@@ -58,7 +58,7 @@ def run():
          P(f"All {len(parts):,} MVTec AD images and {n_def:,} masks from Week 01 were resized to {IMAGE_SIZE} x {IMAGE_SIZE} and corrected with "
            f"<b>{LIGHT[LIGHTING_METHOD].lower()}</b>. {len(ver):,} augmented training images were created; {len(ver) - fails:,} passed every check and {fails:,} failed."),
          P("<b>The split is not batch-disjoint.</b> MVTec AD contains no manufacturing batch IDs, so batch separation can be neither made nor tested. "
-           "Look-alike images were kept together instead (section 6)." if not real else "Real batch IDs were found and used for the split (section 6)."),
+           "Similarity-group splitting was used instead: look-alike images stay in one partition (section 6)." if not real else "Real batch IDs were found and used for the split (section 6)."),
          P("1. Image size", H),
          P("Every original is square (700 to 1024 pixels), so resizing causes no stretching. Masks use nearest-neighbour and stay strictly 0/255. "
            "The table covers every defective image. A Vision Transformer usually reads patches of 16 x 16 pixels, so a defect narrower than 16 pixels is smaller than one patch."),
@@ -113,9 +113,9 @@ def run():
           CondPageBreak(9 * cm), P("6. Splitting and batch verification", H),
           table(["Check", "Result", "Status", "Note"], [(r.Check, r.Result, r.Status, r.Note) for r in spl.itertuples()], (6.3, 2.8, 3, 4.9)),
           P(f"<b>Is there another valid grouping variable?</b> None that represents production. The MVTec train/test folders describe how the benchmark was built, file numbers only give an order, and an "
-            "embedded resolution tag is the same for every image of a product. The similarity groups come from the Week 01 near-duplicate list and prevent one kind of leakage, but they are not batches. "
-            "They would miss the same item photographed after being moved or turned."),
-          P("If the factory supplies batch IDs, put them in the Batch_ID column of the Week 01 extended manifest and run again. The code then keeps each batch in one partition and tests it."),
+            "embedded resolution tag is the same for every image of a product. The similarity groups are calculated from the pictures (pHash plus a detail comparison). They prevent repeat photos of the same item or surface "
+            "from crossing partitions, but they are not batches. Items turned by a large angle between photos can still be missed. See review_output/week01_week02_review_corrections.pdf."),
+          P("If the factory supplies batch IDs, put them in the Batch_ID column of the Week 01 extended manifest and run again. batch_splitting.py then keeps each batch in one partition and tests it."),
           picture("dataset_split_distribution.png", width=14),
           P("7. Limitations", H)]
     small = parts[parts.Defect_Class != "normal"].groupby(["Class_Key", "Partition"]).size().unstack()

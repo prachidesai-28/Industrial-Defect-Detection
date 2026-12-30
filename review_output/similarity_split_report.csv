@@ -1,0 +1,107 @@
+Level,Name,Images,Train,Train_Percent,Validation,Validation_Percent,Test,Test_Percent,Similar_Groups,Largest_Group,Target_Percent
+All images,All,5354,3729,69.6,813,15.2,812,15.2,281,12,70 / 15 / 15
+Condition,Defective,1258,861,68.4,199,15.8,198,15.7,35,9,70 / 15 / 15
+Condition,Normal,4096,2868,70.0,614,15.0,614,15.0,268,12,70 / 15 / 15
+Product,bottle,292,206,70.5,43,14.7,43,14.7,30,12,70 / 15 / 15
+Product,cable,374,258,69.0,58,15.5,58,15.5,0,1,70 / 15 / 15
+Product,capsule,351,249,70.9,51,14.5,51,14.5,15,7,70 / 15 / 15
+Product,carpet,397,275,69.3,61,15.4,61,15.4,33,4,70 / 15 / 15
+Product,grid,342,236,69.0,53,15.5,53,15.5,69,10,70 / 15 / 15
+Product,hazelnut,501,347,69.3,77,15.4,77,15.4,2,2,70 / 15 / 15
+Product,leather,369,255,69.1,57,15.4,57,15.4,26,4,70 / 15 / 15
+Product,metal_nut,335,237,70.7,49,14.6,49,14.6,1,2,70 / 15 / 15
+Product,pill,434,301,69.4,67,15.4,66,15.2,3,2,70 / 15 / 15
+Product,screw,480,336,70.0,72,15.0,72,15.0,13,4,70 / 15 / 15
+Product,tile,347,243,70.0,52,15.0,52,15.0,7,2,70 / 15 / 15
+Product,toothbrush,102,72,70.6,15,14.7,15,14.7,4,2,70 / 15 / 15
+Product,transistor,313,215,68.7,49,15.7,49,15.7,11,3,70 / 15 / 15
+Product,wood,326,226,69.3,50,15.3,50,15.3,38,4,70 / 15 / 15
+Product,zipper,391,273,69.8,59,15.1,59,15.1,29,3,70 / 15 / 15
+Product and class,bottle/broken_large,20,14,70.0,3,15.0,3,15.0,0,1,70 / 15 / 15
+Product and class,bottle/broken_small,22,16,72.7,3,13.6,3,13.6,1,4,70 / 15 / 15
+Product and class,bottle/contamination,21,15,71.4,3,14.3,3,14.3,0,1,70 / 15 / 15
+Product and class,bottle/normal,229,161,70.3,34,14.8,34,14.8,30,12,70 / 15 / 15
+Product and class,cable/bent_wire,13,9,69.2,2,15.4,2,15.4,0,1,70 / 15 / 15
+Product and class,cable/cable_swap,12,8,66.7,2,16.7,2,16.7,0,1,70 / 15 / 15
+Product and class,cable/combined,11,7,63.6,2,18.2,2,18.2,0,1,70 / 15 / 15
+Product and class,cable/cut_inner_insulation,14,10,71.4,2,14.3,2,14.3,0,1,70 / 15 / 15
+Product and class,cable/cut_outer_insulation,10,6,60.0,2,20.0,2,20.0,0,1,70 / 15 / 15
+Product and class,cable/missing_cable,12,8,66.7,2,16.7,2,16.7,0,1,70 / 15 / 15
+Product and class,cable/missing_wire,10,6,60.0,2,20.0,2,20.0,0,1,70 / 15 / 15
+Product and class,cable/normal,282,198,70.2,42,14.9,42,14.9,0,1,70 / 15 / 15
+Product and class,cable/poke_insulation,10,6,60.0,2,20.0,2,20.0,0,1,70 / 15 / 15
+Product and class,capsule/crack,23,17,73.9,3,13.0,3,13.0,0,1,70 / 15 / 15
+Product and class,capsule/faulty_imprint,22,16,72.7,3,13.6,3,13.6,2,7,70 / 15 / 15
+Product and class,capsule/normal,242,170,70.2,36,14.9,36,14.9,15,7,70 / 15 / 15
+Product and class,capsule/poke,21,15,71.4,3,14.3,3,14.3,1,7,70 / 15 / 15
+Product and class,capsule/scratch,23,17,73.9,3,13.0,3,13.0,0,1,70 / 15 / 15
+Product and class,capsule/squeeze,20,14,70.0,3,15.0,3,15.0,0,1,70 / 15 / 15
+Product and class,carpet/color,19,13,68.4,3,15.8,3,15.8,1,2,70 / 15 / 15
+Product and class,carpet/cut,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,carpet/hole,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,carpet/metal_contamination,17,11,64.7,3,17.6,3,17.6,3,4,70 / 15 / 15
+Product and class,carpet/normal,308,216,70.1,46,14.9,46,14.9,28,4,70 / 15 / 15
+Product and class,carpet/thread,19,13,68.4,3,15.8,3,15.8,2,2,70 / 15 / 15
+Product and class,grid/bent,12,8,66.7,2,16.7,2,16.7,5,6,70 / 15 / 15
+Product and class,grid/broken,12,8,66.7,2,16.7,2,16.7,5,9,70 / 15 / 15
+Product and class,grid/glue,11,7,63.6,2,18.2,2,18.2,1,2,70 / 15 / 15
+Product and class,grid/metal_contamination,11,7,63.6,2,18.2,2,18.2,2,3,70 / 15 / 15
+Product and class,grid/normal,285,199,69.8,43,15.1,43,15.1,66,10,70 / 15 / 15
+Product and class,grid/thread,11,7,63.6,2,18.2,2,18.2,3,3,70 / 15 / 15
+Product and class,hazelnut/crack,18,12,66.7,3,16.7,3,16.7,0,1,70 / 15 / 15
+Product and class,hazelnut/cut,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,hazelnut/hole,18,12,66.7,3,16.7,3,16.7,0,1,70 / 15 / 15
+Product and class,hazelnut/normal,431,301,69.8,65,15.1,65,15.1,2,2,70 / 15 / 15
+Product and class,hazelnut/print,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,leather/color,19,13,68.4,3,15.8,3,15.8,0,1,70 / 15 / 15
+Product and class,leather/cut,19,13,68.4,3,15.8,3,15.8,0,1,70 / 15 / 15
+Product and class,leather/fold,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,leather/glue,19,13,68.4,3,15.8,3,15.8,0,1,70 / 15 / 15
+Product and class,leather/normal,277,193,69.7,42,15.2,42,15.2,26,4,70 / 15 / 15
+Product and class,leather/poke,18,12,66.7,3,16.7,3,16.7,0,1,70 / 15 / 15
+Product and class,metal_nut/bent,25,17,68.0,4,16.0,4,16.0,0,1,70 / 15 / 15
+Product and class,metal_nut/color,22,16,72.7,3,13.6,3,13.6,0,1,70 / 15 / 15
+Product and class,metal_nut/flip,23,17,73.9,3,13.0,3,13.0,0,1,70 / 15 / 15
+Product and class,metal_nut/normal,242,170,70.2,36,14.9,36,14.9,1,2,70 / 15 / 15
+Product and class,metal_nut/scratch,23,17,73.9,3,13.0,3,13.0,0,1,70 / 15 / 15
+Product and class,pill/color,25,17,68.0,4,16.0,4,16.0,0,1,70 / 15 / 15
+Product and class,pill/combined,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,pill/contamination,21,15,71.4,3,14.3,3,14.3,1,2,70 / 15 / 15
+Product and class,pill/crack,26,18,69.2,4,15.4,4,15.4,0,1,70 / 15 / 15
+Product and class,pill/faulty_imprint,19,13,68.4,3,15.8,3,15.8,0,1,70 / 15 / 15
+Product and class,pill/normal,293,205,70.0,44,15.0,44,15.0,0,1,70 / 15 / 15
+Product and class,pill/pill_type,9,6,66.7,2,22.2,1,11.1,2,2,70 / 15 / 15
+Product and class,pill/scratch,24,16,66.7,4,16.7,4,16.7,0,1,70 / 15 / 15
+Product and class,screw/manipulated_front,24,16,66.7,4,16.7,4,16.7,0,1,70 / 15 / 15
+Product and class,screw/normal,361,253,70.1,54,15.0,54,15.0,13,4,70 / 15 / 15
+Product and class,screw/scratch_head,24,16,66.7,4,16.7,4,16.7,2,2,70 / 15 / 15
+Product and class,screw/scratch_neck,25,17,68.0,4,16.0,4,16.0,2,2,70 / 15 / 15
+Product and class,screw/thread_side,23,17,73.9,3,13.0,3,13.0,0,1,70 / 15 / 15
+Product and class,screw/thread_top,23,17,73.9,3,13.0,3,13.0,0,1,70 / 15 / 15
+Product and class,tile/crack,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,tile/glue_strip,18,12,66.7,3,16.7,3,16.7,0,1,70 / 15 / 15
+Product and class,tile/gray_stroke,16,12,75.0,2,12.5,2,12.5,1,2,70 / 15 / 15
+Product and class,tile/normal,263,185,70.3,39,14.8,39,14.8,7,2,70 / 15 / 15
+Product and class,tile/oil,18,12,66.7,3,16.7,3,16.7,0,1,70 / 15 / 15
+Product and class,tile/rough,15,11,73.3,2,13.3,2,13.3,4,2,70 / 15 / 15
+Product and class,toothbrush/defective,30,22,73.3,4,13.3,4,13.3,0,1,70 / 15 / 15
+Product and class,toothbrush/normal,72,50,69.4,11,15.3,11,15.3,4,2,70 / 15 / 15
+Product and class,transistor/bent_lead,10,6,60.0,2,20.0,2,20.0,0,1,70 / 15 / 15
+Product and class,transistor/cut_lead,10,6,60.0,2,20.0,2,20.0,0,1,70 / 15 / 15
+Product and class,transistor/damaged_case,10,6,60.0,2,20.0,2,20.0,0,1,70 / 15 / 15
+Product and class,transistor/misplaced,10,6,60.0,2,20.0,2,20.0,1,2,70 / 15 / 15
+Product and class,transistor/normal,273,191,70.0,41,15.0,41,15.0,10,3,70 / 15 / 15
+Product and class,wood/color,8,6,75.0,1,12.5,1,12.5,0,1,70 / 15 / 15
+Product and class,wood/combined,11,7,63.6,2,18.2,2,18.2,0,1,70 / 15 / 15
+Product and class,wood/hole,10,6,60.0,2,20.0,2,20.0,0,1,70 / 15 / 15
+Product and class,wood/liquid,10,6,60.0,2,20.0,2,20.0,1,3,70 / 15 / 15
+Product and class,wood/normal,266,186,69.9,40,15.0,40,15.0,37,4,70 / 15 / 15
+Product and class,wood/scratch,21,15,71.4,3,14.3,3,14.3,1,3,70 / 15 / 15
+Product and class,zipper/broken_teeth,19,13,68.4,3,15.8,3,15.8,0,1,70 / 15 / 15
+Product and class,zipper/combined,16,12,75.0,2,12.5,2,12.5,0,1,70 / 15 / 15
+Product and class,zipper/fabric_border,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,zipper/fabric_interior,16,12,75.0,2,12.5,2,12.5,0,1,70 / 15 / 15
+Product and class,zipper/normal,272,190,69.9,41,15.1,41,15.1,29,3,70 / 15 / 15
+Product and class,zipper/rough,17,11,64.7,3,17.6,3,17.6,0,1,70 / 15 / 15
+Product and class,zipper/split_teeth,18,12,66.7,3,16.7,3,16.7,0,1,70 / 15 / 15
+Product and class,zipper/squeezed_teeth,16,12,75.0,2,12.5,2,12.5,0,1,70 / 15 / 15

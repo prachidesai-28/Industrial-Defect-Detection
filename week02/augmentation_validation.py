@@ -62,10 +62,10 @@ def run(meta, partitions):
     tr = partitions[partitions.Partition == "train"]
     a = pd.DataFrame(dict(Image_ID=tr.Image_ID, Source_Image_ID=tr.Image_ID, Image_File="data/processed/lighting_corrected/" + tr.Image_Path,
                           Mask_File=np.where(tr.Mask_Path != "", "data/processed/masks/" + tr.Mask_Path, ""),
-                          Class_Key=tr.Class_Key, Augmented="No"))
+                          Class_Key=tr.Class_Key, Similarity_Group_ID=tr.Similarity_Group_ID, Augmented="No"))
     b = pd.DataFrame(dict(Image_ID=ok.Aug_ID, Source_Image_ID=ok.Source_Image_ID, Image_File="data/processed/augmented/" + ok.Aug_Image_Path,
                           Mask_File=np.where(ok.Aug_Mask_Path != "", "data/processed/augmented/" + ok.Aug_Mask_Path, ""),
-                          Class_Key=ok.Class_Key, Augmented="Yes"))
+                          Class_Key=ok.Class_Key, Similarity_Group_ID=ok.Similarity_Group_ID, Augmented="Yes"))
     pd.concat([a, b]).to_csv(SPLITS / "train" / "train_with_augmented.csv", index=False)
     log.info("PASS %d, FAIL %d (failed images are left out of train_with_augmented.csv)", (d.Status == "PASS").sum(), (d.Status == "FAIL").sum())
     return d, summary

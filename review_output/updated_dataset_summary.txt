@@ -1,0 +1,30 @@
+INDUSTRIAL DEFECT DETECTION - UPDATED DATASET SUMMARY
+======================================================
+
+Dataset            MVTec AD, Kaggle ipythonx/mvtec-ad version 2, CC BY-NC-SA 4.0
+Images             5,354 (4,096 normal, 1,258 defective)
+Products           15
+Defect classes     73 (product + defect type)
+Masks              1,258
+
+1. MANUFACTURING BATCH IDs (a fact about production)
+   Not Provided. The dataset contains no batch metadata.
+   A batch-disjoint split cannot be made or verified with this dataset.
+
+2. SIMILARITY GROUPS (calculated from the pictures; NOT batches)
+   Pairs compared by pHash           1,011,821
+   Pairs linked as look-alike        488
+   Groups with 2 or more images      281
+   Images in those groups            720
+   Largest group                     12
+   Exact duplicate images            0
+
+3. PARTITIONS (chosen for this project)
+   train       3,729  69.65%
+   validation    813  15.18%
+   test          812  15.17%
+
+4. CHECKS
+   Leakage checks    17 passed, 0 failed, 1 not verifiable (batches)
+   Annotation checks 8 passed, 0 failed
+   Look-alike pairs separated across partitions: 222 before the review, 0 now

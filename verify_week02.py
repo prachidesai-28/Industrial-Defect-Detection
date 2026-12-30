@@ -9,7 +9,7 @@ import pandas as pd
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent
-OUT, PROC, SPLITS = ROOT / "week02_output", ROOT / "data" / "processed", ROOT / "data" / "splits"
+OUT, REVIEW, PROC, SPLITS = ROOT / "week02_output", ROOT / "review_output", ROOT / "data" / "processed", ROOT / "data" / "splits"
 failed = 0
 
 
@@ -39,7 +39,9 @@ def main():
     files = ["image_resize_comparison.png", "lighting_correction_comparison.png", "augmentation_samples.png", "mask_alignment_verification.png",
              "dataset_split_distribution.png", "preprocessing_summary.csv", "augmentation_verification.csv", "batch_split_verification.csv",
              "week02_final_report.pdf"]
-    need = [OUT / f for f in files] + [SPLITS / "all_partitions.csv", SPLITS / "train" / "train_with_augmented.csv",
+    extra = ["updated_image_manifest.csv", "updated_image_manifest.xlsx", "similarity_analysis.csv", "similarity_group_report.csv", "similarity_split_report.csv",
+             "batch_id_limitation_report.pdf", "leakage_verification_report.csv", "updated_dataset_summary.txt", "week01_week02_review_corrections.pdf"]
+    need = [OUT / f for f in files] + [REVIEW / f for f in extra] + [SPLITS / "all_partitions.csv", SPLITS / "train" / "train_with_augmented.csv",
                                        PROC / "augmentation_metadata.csv", PROC / "preprocessing_metadata.csv"]
     missing = [p.relative_to(ROOT).as_posix() for p in need if not p.is_file() or p.stat().st_size == 0]
     if missing:
@@ -49,7 +51,7 @@ def main():
     meta, ver, batch = rd(PROC / "augmentation_metadata.csv"), rd(OUT / "augmentation_verification.csv"), rd(OUT / "batch_split_verification.csv")
     size = int(rd(PROC / "preprocessing_metadata.csv").New_Width.iloc[0])
 
-    check("Deliverables", True, f"all {len(files)} files present")
+    check("Deliverables", True, f"all {len(files) + len(extra)} files present")
     check("Images from Week 01", len(parts) == 5354, len(parts))
     print("Opening every processed image and mask (this takes a few minutes)...", flush=True)
     masks = parts[parts.Mask_Path != ""].Mask_Path
@@ -73,8 +75,19 @@ def main():
     held = set(sets["validation"].Image_ID) | set(sets["test"].Image_ID)
     leak = int(train.Source_Image_ID.isin(held).sum())
     check("Validation or test images used in training", leak == 0, leak)
-    sim = parts[parts.Similarity_Group != ""].groupby("Similarity_Group").Partition.nunique()
-    check("Look-alike groups split across partitions", not (sim > 1).any(), int((sim > 1).sum()))
+    sim = parts.groupby("Similarity_Group_ID").Partition.nunique()
+    check("Similarity groups in more than one partition", not (sim > 1).any(), f"{int((sim > 1).sum())} of {int((parts.Similarity_Group_ID.value_counts() > 1).sum())} groups")
+    pairs = rd(REVIEW / "similarity_analysis.csv"); pairs, part = pairs[pairs.Linked == "Yes"], parts.set_index("Image_ID").Partition
+    n = int((pairs.Image_ID_A.map(part) != pairs.Image_ID_B.map(part)).sum())
+    check("Look-alike pairs separated across partitions", n == 0, f"{n} of {len(pairs)} pairs")
+    group = parts.set_index("Image_ID").Similarity_Group_ID
+    n = int((train.Similarity_Group_ID != train.Source_Image_ID.map(group)).sum())
+    check("Augmented images outside their parent's group", n == 0, n)
+    man = rd(REVIEW / "updated_image_manifest.csv").set_index("Image_ID").reindex(parts.Image_ID)
+    same = (man.Dataset_Partition.to_numpy() == parts.Partition.to_numpy()).all() and (man.Similarity_Group_ID.to_numpy() == parts.Similarity_Group_ID.to_numpy()).all()
+    check("Updated manifest agrees with the partitions", bool(same), f"{len(man)} images")
+    leak = rd(REVIEW / "leakage_verification_report.csv")
+    check("Leakage report", not (leak.Status == "FAIL").any(), f"{int((leak.Status == 'PASS').sum())} passed, {int((leak.Status == 'FAIL').sum())} failed")
     lost = sum(not (ROOT / p).is_file() for c in ("Image_File", "Mask_File") for p in train[c] if p)
     check("Files listed for training exist", lost == 0, f"{len(train)} training images, {lost} files missing")
     row = batch[batch.Check.str.startswith("Batches found")].iloc[0]

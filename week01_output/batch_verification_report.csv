@@ -1,0 +1,8 @@
+Source_Checked,Items_Checked,Batch_References_Found,Finding,Conclusion
+Folder and file names,5354,0,"Names give the product, split, defect type and a number",Manufacturing batch IDs: Not Provided
+Metadata stored inside the image files,5354,0,"Fields present: dpi, gamma; files with EXIF data: 0",Manufacturing batch IDs: Not Provided
+Readme and license files,32,0,Describe the folders and the license only,Manufacturing batch IDs: Not Provided
+Resolution tag (dpi) as a hidden group,5354,0,"Same for every image of a product, so it cannot separate batches",Manufacturing batch IDs: Not Provided
+"Image numbers (000, 001, ...)",5354,0,An order only. No source says that it follows production,Manufacturing batch IDs: Not Provided
+MVTec train and test folders,2,0,"Made for the benchmark, not for production",Manufacturing batch IDs: Not Provided
+Batch_ID column of the Week 01 manifest,5354,0,0 images have a real batch ID,Manufacturing batch IDs: Not Provided

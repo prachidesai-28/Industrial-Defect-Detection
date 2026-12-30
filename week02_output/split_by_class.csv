@@ -52,7 +52,7 @@ pill/contamination,15,3,3
 pill/crack,18,4,4
 pill/faulty_imprint,13,3,3
 pill/normal,205,44,44
-pill/pill_type,7,1,1
+pill/pill_type,6,2,1
 pill/scratch,16,4,4
 screw/manipulated_front,16,4,4
 screw/normal,253,54,54

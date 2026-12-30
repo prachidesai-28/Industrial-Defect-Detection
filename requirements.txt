@@ -10,3 +10,6 @@ opencv-python-headless
 albumentations>=2.0,<3
 matplotlib
 reportlab
+# Review corrections
+scipy
+scikit-learn

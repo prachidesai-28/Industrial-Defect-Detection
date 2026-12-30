@@ -30,7 +30,7 @@ pip install -r requirements.txt
 | `python week02/main.py` | Runs all of Week 02 | `WEEK 02 COMPLETE` |
 | `python verify_week02.py` | Checks Week 02 | `ALL WEEK 02 CHECKS PASSED` |
 
-After `main.py` has run once, each Week 02 part can be run alone, for example `python week02/lighting_correction.py`.
+`main.py` also runs the similarity, leakage and review steps. After it has run once, each Week 02 part can be run alone, for example `python week02/lighting_correction.py`.
 
 ## 5. Troubleshooting
 

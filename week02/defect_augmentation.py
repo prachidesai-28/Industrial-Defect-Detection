@@ -142,7 +142,7 @@ def run(partitions):
         save_png(AUGMENTED / ip, a)
         if mp: save_png(AUGMENTED / mp, m)
         return dict(Aug_ID=name, Source_Image_ID=r.Image_ID, Partition="train", Product_Category=r.Product_Category,
-                    Defect_Class=r.Defect_Class, Class_Key=r.Class_Key, Aug_Image_Path=ip, Aug_Mask_Path=mp, Source_Image_Path=r.Image_Path,
+                    Defect_Class=r.Defect_Class, Class_Key=r.Class_Key, Similarity_Group_ID=r.Similarity_Group_ID, Aug_Image_Path=ip, Aug_Mask_Path=mp, Source_Image_Path=r.Image_Path,
                     Source_Mask_Path=r.Mask_Path, Transforms=" + ".join(used), Tries=tries, Failed=False,
                     **{f"M{k}": round(float(v), 8) for k, v in enumerate(M.ravel())})
     d = pd.DataFrame(parallel(one, jobs, "augmented"))

@@ -1,0 +1,12 @@
+Check,Count,Status,Note
+Product category matches the folder,0,PASS,
+Defect class matches the original folder label,0,PASS,'good' is renamed 'normal'
+Defective images without a mask,0,PASS,"1,258 defective images"
+Masks with a different size from the image,0,PASS,
+Empty masks,0,PASS,
+Normal images that have a mask,0,PASS,
+Duplicate Image_ID values,0,PASS,
+Exact duplicate images,0,PASS,Decoded pixels compared
+Defect names used by more than one product,14,INFO,Use product and class together as the label
+Look-alike pairs with one normal and one defective image,35,INFO,"Expected: the same item or surface with and without a defect, or items in the same pose. Must stay in one partition"
+Look-alike pairs with two different defect classes,7,INFO,Kept in one partition

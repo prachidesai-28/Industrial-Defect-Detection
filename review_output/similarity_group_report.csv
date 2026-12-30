@@ -1,0 +1,282 @@
+index,Product_Category,Images,Dataset_Partition,Defect_Classes,Lowest_Linked_Detail_Score,Smallest_pHash_Distance,Link_Rules,Manufacturing_Batch_ID,Image_IDs
+SIM_0005,bottle,12,train,normal,0.9206,22,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_004; MVTEC_bottle_train_normal_048; MVTEC_bottle_train_normal_068; MVTEC_bottle_train_normal_080; MVTEC_bottle_train_normal_091; MVTEC_bottle_train_normal_096; MVTEC_bottle_train_normal_107; MVTEC_bottle_train_normal_118; MVTEC_bottle_train_normal_130; MVTEC_bottle_train_normal_143; MVTEC_bottle_train_normal_157; MVTEC_bottle_train_normal_173
+SIM_0006,bottle,8,validation,normal,0.9205,34,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_005; MVTEC_bottle_train_normal_025; MVTEC_bottle_train_normal_036; MVTEC_bottle_train_normal_059; MVTEC_bottle_train_normal_094; MVTEC_bottle_train_normal_152; MVTEC_bottle_train_normal_168; MVTEC_bottle_train_normal_177
+SIM_0008,bottle,7,train,normal,0.9267,30,pHash and detail,Not Provided,MVTEC_bottle_train_normal_007; MVTEC_bottle_train_normal_161; MVTEC_bottle_train_normal_176; MVTEC_bottle_train_normal_179; MVTEC_bottle_train_normal_187; MVTEC_bottle_train_normal_189; MVTEC_bottle_test_normal_017
+SIM_0011,bottle,8,test,normal,0.9227,34,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_010; MVTEC_bottle_train_normal_033; MVTEC_bottle_train_normal_054; MVTEC_bottle_train_normal_102; MVTEC_bottle_train_normal_129; MVTEC_bottle_train_normal_165; MVTEC_bottle_train_normal_183; MVTEC_bottle_train_normal_185
+SIM_0013,bottle,2,train,normal,0.9329,56,pHash and detail,Not Provided,MVTEC_bottle_train_normal_012; MVTEC_bottle_test_normal_013
+SIM_0017,bottle,5,validation,normal,0.9205,40,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_016; MVTEC_bottle_train_normal_050; MVTEC_bottle_train_normal_062; MVTEC_bottle_train_normal_196; MVTEC_bottle_test_normal_001
+SIM_0020,bottle,2,train,normal,0.9306,44,pHash and detail,Not Provided,MVTEC_bottle_train_normal_019; MVTEC_bottle_train_normal_030
+SIM_0022,bottle,7,train,normal,0.9204,38,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_021; MVTEC_bottle_train_normal_031; MVTEC_bottle_train_normal_078; MVTEC_bottle_train_normal_093; MVTEC_bottle_train_normal_180; MVTEC_bottle_train_normal_193; MVTEC_bottle_test_normal_008
+SIM_0023,bottle,3,train,normal,0.9205,44,pHash and detail,Not Provided,MVTEC_bottle_train_normal_022; MVTEC_bottle_train_normal_104; MVTEC_bottle_train_normal_136
+SIM_0029,bottle,2,validation,normal,0.9338,56,pHash and detail,Not Provided,MVTEC_bottle_train_normal_029; MVTEC_bottle_train_normal_131
+SIM_0030,bottle,2,train,normal,0.9295,56,pHash and detail,Not Provided,MVTEC_bottle_train_normal_032; MVTEC_bottle_train_normal_208
+SIM_0031,bottle,3,train,normal,0.9204,44,pHash and detail,Not Provided,MVTEC_bottle_train_normal_034; MVTEC_bottle_train_normal_058; MVTEC_bottle_test_normal_018
+SIM_0033,bottle,4,test,normal,0.9204,50,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_037; MVTEC_bottle_train_normal_100; MVTEC_bottle_train_normal_206; MVTEC_bottle_test_normal_004
+SIM_0034,bottle,2,train,normal,0.9209,62,Detail (shifted photo),Not Provided,MVTEC_bottle_train_normal_038; MVTEC_bottle_train_normal_105
+SIM_0035,bottle,6,train,normal,0.9204,34,pHash and detail,Not Provided,MVTEC_bottle_train_normal_039; MVTEC_bottle_train_normal_123; MVTEC_bottle_train_normal_171; MVTEC_bottle_train_normal_174; MVTEC_bottle_train_normal_184; MVTEC_bottle_train_normal_200
+SIM_0036,bottle,3,train,normal,0.9265,48,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_040; MVTEC_bottle_train_normal_149; MVTEC_bottle_train_normal_159
+SIM_0040,bottle,4,train,normal,0.9229,40,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_044; MVTEC_bottle_train_normal_117; MVTEC_bottle_train_normal_120; MVTEC_bottle_train_normal_146
+SIM_0045,bottle,2,train,normal,0.9213,54,pHash and detail,Not Provided,MVTEC_bottle_train_normal_051; MVTEC_bottle_train_normal_164
+SIM_0046,bottle,2,train,normal,0.9236,36,pHash and detail,Not Provided,MVTEC_bottle_train_normal_052; MVTEC_bottle_train_normal_163
+SIM_0052,bottle,2,train,normal,0.9628,50,pHash and detail,Not Provided,MVTEC_bottle_train_normal_061; MVTEC_bottle_train_normal_125
+SIM_0058,bottle,2,validation,normal,0.9973,14,pHash and detail,Not Provided,MVTEC_bottle_train_normal_069; MVTEC_bottle_train_normal_070
+SIM_0060,bottle,4,train,normal,0.9237,20,pHash and detail,Not Provided,MVTEC_bottle_train_normal_072; MVTEC_bottle_train_normal_084; MVTEC_bottle_train_normal_175; MVTEC_bottle_train_normal_182
+SIM_0062,bottle,4,train,"broken_small, normal",0.924,20,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_bottle_train_normal_074; MVTEC_bottle_train_normal_119; MVTEC_bottle_train_normal_137; MVTEC_bottle_test_broken_small_007
+SIM_0065,bottle,2,test,normal,0.9217,36,pHash and detail,Not Provided,MVTEC_bottle_train_normal_077; MVTEC_bottle_train_normal_097
+SIM_0077,bottle,2,train,normal,0.9431,26,pHash and detail,Not Provided,MVTEC_bottle_train_normal_095; MVTEC_bottle_train_normal_162
+SIM_0082,bottle,2,train,normal,0.9354,34,pHash and detail,Not Provided,MVTEC_bottle_train_normal_106; MVTEC_bottle_train_normal_109
+SIM_0084,bottle,7,train,normal,0.9218,24,pHash and detail,Not Provided,MVTEC_bottle_train_normal_110; MVTEC_bottle_train_normal_113; MVTEC_bottle_train_normal_140; MVTEC_bottle_train_normal_172; MVTEC_bottle_train_normal_198; MVTEC_bottle_train_normal_204; MVTEC_bottle_test_normal_003
+SIM_0090,bottle,2,train,normal,0.9503,38,pHash and detail,Not Provided,MVTEC_bottle_train_normal_121; MVTEC_bottle_train_normal_199
+SIM_0101,bottle,3,test,normal,0.9234,42,pHash and detail,Not Provided,MVTEC_bottle_train_normal_139; MVTEC_bottle_train_normal_167; MVTEC_bottle_test_normal_005
+SIM_0111,bottle,2,train,normal,0.9331,48,pHash and detail,Not Provided,MVTEC_bottle_train_normal_154; MVTEC_bottle_test_normal_014
+SIM_0584,capsule,2,train,normal,0.7854,12,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_003; MVTEC_capsule_train_normal_106
+SIM_0585,capsule,2,train,normal,0.8471,12,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_004; MVTEC_capsule_train_normal_155
+SIM_0588,capsule,5,validation,"faulty_imprint, normal",0.7699,8,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_007; MVTEC_capsule_train_normal_042; MVTEC_capsule_train_normal_108; MVTEC_capsule_test_faulty_imprint_011; MVTEC_capsule_test_normal_022
+SIM_0590,capsule,3,train,normal,0.8076,12,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_009; MVTEC_capsule_train_normal_071; MVTEC_capsule_train_normal_187
+SIM_0591,capsule,2,train,normal,0.8066,12,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_010; MVTEC_capsule_test_normal_000
+SIM_0594,capsule,7,train,"faulty_imprint, normal, poke",0.7234,8,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_013; MVTEC_capsule_train_normal_078; MVTEC_capsule_train_normal_094; MVTEC_capsule_train_normal_098; MVTEC_capsule_train_normal_126; MVTEC_capsule_test_faulty_imprint_013; MVTEC_capsule_test_poke_006
+SIM_0609,capsule,2,validation,normal,0.8551,12,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_028; MVTEC_capsule_test_normal_015
+SIM_0620,capsule,2,train,normal,0.9332,22,pHash and detail,Not Provided,MVTEC_capsule_train_normal_039; MVTEC_capsule_train_normal_194
+SIM_0622,capsule,5,test,normal,0.7574,8,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_041; MVTEC_capsule_train_normal_127; MVTEC_capsule_train_normal_175; MVTEC_capsule_train_normal_183; MVTEC_capsule_train_normal_217
+SIM_0625,capsule,2,train,normal,0.8078,8,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_045; MVTEC_capsule_train_normal_143
+SIM_0657,capsule,2,test,normal,0.7899,12,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_079; MVTEC_capsule_test_normal_010
+SIM_0723,capsule,2,train,normal,0.8107,10,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_152; MVTEC_capsule_train_normal_204
+SIM_0732,capsule,3,train,normal,0.7921,10,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_162; MVTEC_capsule_train_normal_174; MVTEC_capsule_test_normal_012
+SIM_0735,capsule,3,train,normal,0.8506,10,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_165; MVTEC_capsule_train_normal_176; MVTEC_capsule_test_normal_008
+SIM_0760,capsule,2,train,normal,0.8211,10,pHash near-identical,Not Provided,MVTEC_capsule_train_normal_196; MVTEC_capsule_train_normal_206
+SIM_0905,carpet,2,test,normal,0.9725,116,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_002; MVTEC_carpet_train_normal_005
+SIM_0909,carpet,2,train,normal,0.7258,112,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_007; MVTEC_carpet_train_normal_279
+SIM_0910,carpet,2,train,normal,0.9344,114,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_008; MVTEC_carpet_train_normal_010
+SIM_0913,carpet,2,train,normal,0.8118,132,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_012; MVTEC_carpet_train_normal_231
+SIM_0920,carpet,2,test,normal,0.896,116,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_019; MVTEC_carpet_train_normal_048
+SIM_0921,carpet,2,train,normal,0.9483,128,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_020; MVTEC_carpet_train_normal_047
+SIM_0929,carpet,2,train,normal,0.9796,126,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_028; MVTEC_carpet_train_normal_033
+SIM_0939,carpet,2,train,normal,0.9307,138,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_039; MVTEC_carpet_train_normal_045
+SIM_0956,carpet,2,train,normal,0.9099,128,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_059; MVTEC_carpet_train_normal_182
+SIM_0957,carpet,2,train,normal,0.9651,136,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_060; MVTEC_carpet_train_normal_181
+SIM_0979,carpet,2,validation,normal,0.8987,112,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_082; MVTEC_carpet_train_normal_172
+SIM_0993,carpet,2,test,normal,0.7876,114,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_096; MVTEC_carpet_train_normal_151
+SIM_1002,carpet,2,train,normal,0.9499,124,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_105; MVTEC_carpet_train_normal_109
+SIM_1009,carpet,2,train,normal,0.9616,124,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_113; MVTEC_carpet_train_normal_120
+SIM_1052,carpet,2,train,normal,0.9033,126,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_158; MVTEC_carpet_train_normal_160
+SIM_1076,carpet,2,train,normal,0.7298,120,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_186; MVTEC_carpet_train_normal_219
+SIM_1078,carpet,4,train,normal,0.7707,118,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_188; MVTEC_carpet_train_normal_196; MVTEC_carpet_train_normal_208; MVTEC_carpet_train_normal_213
+SIM_1083,carpet,2,train,normal,0.8801,142,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_193; MVTEC_carpet_train_normal_211
+SIM_1095,carpet,2,validation,normal,0.9129,128,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_206; MVTEC_carpet_train_normal_212
+SIM_1105,carpet,2,test,normal,0.7505,116,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_221; MVTEC_carpet_train_normal_237
+SIM_1106,carpet,4,validation,normal,0.8556,114,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_222; MVTEC_carpet_train_normal_228; MVTEC_carpet_train_normal_248; MVTEC_carpet_train_normal_269
+SIM_1111,carpet,2,train,normal,0.9891,120,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_227; MVTEC_carpet_train_normal_229
+SIM_1124,carpet,2,train,normal,0.9834,114,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_244; MVTEC_carpet_train_normal_245
+SIM_1127,carpet,2,train,normal,0.9907,86,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_249; MVTEC_carpet_train_normal_253
+SIM_1128,carpet,2,train,normal,0.9638,110,Detail (shifted photo),Not Provided,MVTEC_carpet_train_normal_250; MVTEC_carpet_train_normal_254
+SIM_1168,carpet,2,train,"color, thread",0.8086,116,Detail (shifted photo),Not Provided,MVTEC_carpet_test_color_014; MVTEC_carpet_test_thread_017
+SIM_1190,carpet,2,validation,normal,0.9614,114,Detail (shifted photo),Not Provided,MVTEC_carpet_test_normal_000; MVTEC_carpet_test_normal_024
+SIM_1191,carpet,2,test,normal,0.987,132,Detail (shifted photo),Not Provided,MVTEC_carpet_test_normal_001; MVTEC_carpet_test_normal_021
+SIM_1207,carpet,2,train,normal,0.9946,126,Detail (shifted photo),Not Provided,MVTEC_carpet_test_normal_017; MVTEC_carpet_test_normal_018
+SIM_1234,carpet,2,test,metal_contamination,0.9344,132,Detail (shifted photo),Not Provided,MVTEC_carpet_test_metal_contamination_002; MVTEC_carpet_test_metal_contamination_003
+SIM_1237,carpet,3,validation,metal_contamination,0.9184,100,Detail (shifted photo),Not Provided,MVTEC_carpet_test_metal_contamination_006; MVTEC_carpet_test_metal_contamination_011; MVTEC_carpet_test_metal_contamination_012
+SIM_1239,carpet,4,train,metal_contamination,0.8201,122,Detail (shifted photo),Not Provided,MVTEC_carpet_test_metal_contamination_008; MVTEC_carpet_test_metal_contamination_013; MVTEC_carpet_test_metal_contamination_014; MVTEC_carpet_test_metal_contamination_015
+SIM_1249,carpet,2,validation,thread,0.9364,122,Detail (shifted photo),Not Provided,MVTEC_carpet_test_thread_006; MVTEC_carpet_test_thread_007
+SIM_1260,grid,9,validation,"broken, normal",0.9338,102,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_000; MVTEC_grid_train_normal_005; MVTEC_grid_train_normal_047; MVTEC_grid_train_normal_222; MVTEC_grid_train_normal_245; MVTEC_grid_train_normal_247; MVTEC_grid_train_normal_254; MVTEC_grid_test_broken_004; MVTEC_grid_test_broken_008
+SIM_1263,grid,2,train,normal,0.9703,82,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_003; MVTEC_grid_train_normal_240
+SIM_1265,grid,2,train,normal,0.9774,140,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_006; MVTEC_grid_train_normal_015
+SIM_1266,grid,10,train,normal,0.9204,60,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_grid_train_normal_007; MVTEC_grid_train_normal_016; MVTEC_grid_train_normal_019; MVTEC_grid_train_normal_025; MVTEC_grid_train_normal_076; MVTEC_grid_train_normal_212; MVTEC_grid_train_normal_224; MVTEC_grid_train_normal_248; MVTEC_grid_train_normal_251; MVTEC_grid_train_normal_255
+SIM_1267,grid,2,test,normal,0.9479,118,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_008; MVTEC_grid_train_normal_256
+SIM_1268,grid,2,train,normal,0.952,136,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_009; MVTEC_grid_train_normal_050
+SIM_1269,grid,2,train,normal,0.9752,134,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_010; MVTEC_grid_train_normal_055
+SIM_1271,grid,2,train,normal,0.9416,146,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_012; MVTEC_grid_train_normal_176
+SIM_1275,grid,5,train,normal,0.9206,102,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_018; MVTEC_grid_train_normal_027; MVTEC_grid_train_normal_031; MVTEC_grid_train_normal_223; MVTEC_grid_train_normal_233
+SIM_1277,grid,4,train,"bent, normal",0.9294,108,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_021; MVTEC_grid_train_normal_205; MVTEC_grid_train_normal_246; MVTEC_grid_test_bent_011
+SIM_1278,grid,2,train,normal,0.959,128,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_022; MVTEC_grid_train_normal_239
+SIM_1279,grid,3,validation,normal,0.9723,96,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_023; MVTEC_grid_train_normal_214; MVTEC_grid_train_normal_221
+SIM_1280,grid,3,train,normal,0.9353,106,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_024; MVTEC_grid_train_normal_035; MVTEC_grid_train_normal_058
+SIM_1281,grid,2,validation,normal,0.9515,88,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_026; MVTEC_grid_train_normal_249
+SIM_1285,grid,3,train,normal,0.9285,116,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_032; MVTEC_grid_train_normal_033; MVTEC_grid_train_normal_132
+SIM_1286,grid,2,test,normal,0.9499,138,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_034; MVTEC_grid_train_normal_046
+SIM_1289,grid,3,train,normal,0.95,100,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_038; MVTEC_grid_train_normal_054; MVTEC_grid_train_normal_263
+SIM_1291,grid,4,train,normal,0.9342,106,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_040; MVTEC_grid_train_normal_198; MVTEC_grid_train_normal_206; MVTEC_grid_train_normal_232
+SIM_1299,grid,2,train,normal,0.9613,100,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_051; MVTEC_grid_train_normal_260
+SIM_1305,grid,2,test,"broken, normal",0.9618,134,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_060; MVTEC_grid_test_broken_006
+SIM_1306,grid,4,test,normal,0.9266,78,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_061; MVTEC_grid_train_normal_200; MVTEC_grid_train_normal_204; MVTEC_grid_train_normal_257
+SIM_1307,grid,6,test,"bent, normal",0.9608,52,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_grid_train_normal_062; MVTEC_grid_train_normal_110; MVTEC_grid_train_normal_201; MVTEC_grid_train_normal_235; MVTEC_grid_train_normal_243; MVTEC_grid_test_bent_009
+SIM_1308,grid,4,train,normal,0.9543,150,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_063; MVTEC_grid_train_normal_197; MVTEC_grid_train_normal_202; MVTEC_grid_train_normal_216
+SIM_1311,grid,2,train,normal,0.9702,62,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_066; MVTEC_grid_train_normal_215
+SIM_1315,grid,2,validation,"metal_contamination, normal",0.9511,156,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_070; MVTEC_grid_test_metal_contamination_007
+SIM_1320,grid,2,train,normal,0.98,150,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_075; MVTEC_grid_train_normal_225
+SIM_1321,grid,2,train,normal,0.9626,140,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_077; MVTEC_grid_train_normal_194
+SIM_1322,grid,2,train,normal,0.9471,156,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_078; MVTEC_grid_train_normal_097
+SIM_1324,grid,2,train,normal,0.9629,126,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_080; MVTEC_grid_test_normal_007
+SIM_1325,grid,4,train,normal,0.9288,96,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_081; MVTEC_grid_train_normal_083; MVTEC_grid_train_normal_140; MVTEC_grid_train_normal_174
+SIM_1326,grid,2,train,normal,0.927,98,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_082; MVTEC_grid_train_normal_156
+SIM_1329,grid,4,validation,normal,0.9375,66,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_086; MVTEC_grid_train_normal_105; MVTEC_grid_train_normal_115; MVTEC_grid_train_normal_122
+SIM_1330,grid,2,validation,normal,0.9951,84,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_087; MVTEC_grid_train_normal_096
+SIM_1331,grid,2,test,normal,0.9572,162,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_088; MVTEC_grid_train_normal_154
+SIM_1332,grid,4,train,normal,0.9541,94,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_089; MVTEC_grid_train_normal_098; MVTEC_grid_train_normal_168; MVTEC_grid_test_normal_013
+SIM_1333,grid,2,train,normal,0.9743,120,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_090; MVTEC_grid_train_normal_126
+SIM_1335,grid,3,train,"broken, normal",0.9406,130,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_092; MVTEC_grid_train_normal_108; MVTEC_grid_test_broken_009
+SIM_1337,grid,2,train,normal,0.9397,104,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_094; MVTEC_grid_train_normal_103
+SIM_1338,grid,4,train,normal,0.9475,82,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_095; MVTEC_grid_train_normal_104; MVTEC_grid_train_normal_109; MVTEC_grid_train_normal_120
+SIM_1345,grid,5,train,normal,0.9271,104,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_111; MVTEC_grid_train_normal_138; MVTEC_grid_train_normal_151; MVTEC_grid_train_normal_177; MVTEC_grid_train_normal_188
+SIM_1347,grid,2,train,normal,0.9567,146,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_113; MVTEC_grid_train_normal_185
+SIM_1353,grid,4,test,normal,0.943,98,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_121; MVTEC_grid_train_normal_211; MVTEC_grid_train_normal_217; MVTEC_grid_train_normal_262
+SIM_1356,grid,3,test,"normal, thread",0.9506,74,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_125; MVTEC_grid_train_normal_160; MVTEC_grid_test_thread_007
+SIM_1357,grid,4,train,normal,0.9261,66,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_127; MVTEC_grid_train_normal_155; MVTEC_grid_train_normal_173; MVTEC_grid_test_normal_010
+SIM_1362,grid,2,train,normal,0.9502,170,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_133; MVTEC_grid_train_normal_147
+SIM_1365,grid,2,train,normal,0.9779,160,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_136; MVTEC_grid_train_normal_163
+SIM_1366,grid,2,validation,normal,0.9751,116,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_137; MVTEC_grid_test_normal_016
+SIM_1367,grid,2,test,normal,0.9849,122,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_139; MVTEC_grid_train_normal_144
+SIM_1368,grid,2,train,normal,0.9864,158,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_141; MVTEC_grid_train_normal_150
+SIM_1374,grid,2,train,normal,0.952,106,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_149; MVTEC_grid_train_normal_182
+SIM_1375,grid,3,train,normal,0.949,70,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_152; MVTEC_grid_train_normal_167; MVTEC_grid_test_normal_001
+SIM_1378,grid,2,train,normal,0.9492,158,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_158; MVTEC_grid_test_normal_002
+SIM_1379,grid,2,train,normal,0.9227,132,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_159; MVTEC_grid_train_normal_179
+SIM_1383,grid,3,validation,normal,0.9581,104,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_165; MVTEC_grid_train_normal_199; MVTEC_grid_train_normal_207
+SIM_1384,grid,2,train,normal,0.9711,138,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_166; MVTEC_grid_train_normal_178
+SIM_1389,grid,2,train,"broken, normal",0.9385,96,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_175; MVTEC_grid_test_broken_011
+SIM_1392,grid,2,validation,normal,0.9207,162,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_183; MVTEC_grid_test_normal_000
+SIM_1395,grid,2,test,normal,0.9692,136,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_187; MVTEC_grid_train_normal_210
+SIM_1397,grid,2,validation,"normal, thread",0.9208,146,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_190; MVTEC_grid_test_thread_002
+SIM_1398,grid,3,train,"bent, normal",0.9611,136,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_191; MVTEC_grid_train_normal_228; MVTEC_grid_test_bent_008
+SIM_1399,grid,2,train,normal,0.9492,104,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_192; MVTEC_grid_train_normal_213
+SIM_1402,grid,2,train,normal,0.9285,86,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_196; MVTEC_grid_train_normal_258
+SIM_1403,grid,2,train,normal,0.9264,128,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_203; MVTEC_grid_train_normal_253
+SIM_1404,grid,4,train,normal,0.979,68,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_208; MVTEC_grid_train_normal_231; MVTEC_grid_train_normal_234; MVTEC_grid_train_normal_241
+SIM_1406,grid,2,train,normal,0.9406,148,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_218; MVTEC_grid_train_normal_261
+SIM_1407,grid,2,test,normal,0.9965,154,Detail (shifted photo),Not Provided,MVTEC_grid_train_normal_219; MVTEC_grid_train_normal_229
+SIM_1424,grid,2,validation,"bent, glue",0.9706,92,Detail (shifted photo),Not Provided,MVTEC_grid_test_bent_004; MVTEC_grid_test_glue_002
+SIM_1425,grid,2,train,"bent, broken",0.9457,156,Detail (shifted photo),Not Provided,MVTEC_grid_test_bent_005; MVTEC_grid_test_broken_007
+SIM_1460,grid,3,train,"metal_contamination, thread",0.9263,122,Detail (shifted photo),Not Provided,MVTEC_grid_test_metal_contamination_001; MVTEC_grid_test_thread_005; MVTEC_grid_test_thread_008
+SIM_1557,hazelnut,2,train,normal,0.8837,52,pHash and detail,Not Provided,MVTEC_hazelnut_train_normal_081; MVTEC_hazelnut_train_normal_083
+SIM_1846,hazelnut,2,validation,normal,0.8933,32,pHash and detail,Not Provided,MVTEC_hazelnut_train_normal_371; MVTEC_hazelnut_train_normal_374
+SIM_1980,leather,2,validation,normal,0.9887,96,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_005; MVTEC_leather_train_normal_214
+SIM_1989,leather,2,test,normal,0.9893,120,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_014; MVTEC_leather_train_normal_151
+SIM_2002,leather,2,train,normal,0.9904,116,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_027; MVTEC_leather_train_normal_198
+SIM_2004,leather,2,train,normal,0.8567,104,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_029; MVTEC_leather_train_normal_137
+SIM_2005,leather,4,train,normal,0.8505,110,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_030; MVTEC_leather_train_normal_136; MVTEC_leather_train_normal_141; MVTEC_leather_train_normal_158
+SIM_2006,leather,2,train,normal,0.9914,118,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_031; MVTEC_leather_train_normal_138
+SIM_2014,leather,2,validation,normal,0.9891,104,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_039; MVTEC_leather_train_normal_125
+SIM_2015,leather,2,test,normal,0.9869,102,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_040; MVTEC_leather_train_normal_126
+SIM_2020,leather,2,train,normal,0.9889,122,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_045; MVTEC_leather_train_normal_130
+SIM_2025,leather,2,train,normal,0.9828,112,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_050; MVTEC_leather_train_normal_065
+SIM_2027,leather,2,train,normal,0.9904,104,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_052; MVTEC_leather_train_normal_154
+SIM_2028,leather,2,train,normal,0.9916,110,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_053; MVTEC_leather_train_normal_166
+SIM_2031,leather,2,train,normal,0.9874,116,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_056; MVTEC_leather_train_normal_190
+SIM_2035,leather,2,validation,normal,0.9916,104,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_060; MVTEC_leather_train_normal_111
+SIM_2036,leather,2,test,normal,0.9905,116,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_061; MVTEC_leather_train_normal_112
+SIM_2048,leather,2,train,normal,0.9886,110,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_074; MVTEC_leather_train_normal_096
+SIM_2054,leather,2,train,normal,0.9905,114,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_080; MVTEC_leather_train_normal_102
+SIM_2057,leather,2,train,normal,0.9896,96,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_083; MVTEC_leather_train_normal_104
+SIM_2095,leather,2,train,normal,0.9874,102,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_128; MVTEC_leather_train_normal_183
+SIM_2104,leather,2,validation,normal,0.9877,106,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_142; MVTEC_leather_train_normal_207
+SIM_2106,leather,2,test,normal,0.9864,100,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_144; MVTEC_leather_train_normal_217
+SIM_2132,leather,2,train,normal,0.9907,104,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_174; MVTEC_leather_train_normal_175
+SIM_2144,leather,2,train,normal,0.986,104,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_188; MVTEC_leather_train_normal_200
+SIM_2146,leather,2,train,normal,0.9819,112,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_191; MVTEC_leather_train_normal_196
+SIM_2172,leather,2,train,normal,0.9913,116,Detail (shifted photo),Not Provided,MVTEC_leather_train_normal_223; MVTEC_leather_train_normal_234
+SIM_2273,leather,2,train,normal,0.9913,112,Detail (shifted photo),Not Provided,MVTEC_leather_test_normal_006; MVTEC_leather_test_normal_011
+SIM_2456,metal_nut,2,train,normal,0.9796,10,pHash near-identical,Not Provided,MVTEC_metal_nut_train_normal_140; MVTEC_metal_nut_train_normal_166
+SIM_2966,pill,2,train,contamination,0.8948,80,Speckle pattern,Not Provided,MVTEC_pill_test_contamination_007; MVTEC_pill_test_contamination_008
+SIM_3050,pill,2,train,pill_type,0.9303,20,pHash and detail,Not Provided,MVTEC_pill_test_pill_type_000; MVTEC_pill_test_pill_type_005
+SIM_3052,pill,2,validation,pill_type,0.9657,12,pHash near-identical,Not Provided,MVTEC_pill_test_pill_type_002; MVTEC_pill_test_pill_type_004
+SIM_3102,screw,2,test,"normal, scratch_head",0.4871,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_021; MVTEC_screw_test_scratch_head_010
+SIM_3114,screw,4,train,normal,0.546,10,pHash near-identical,Not Provided,MVTEC_screw_train_normal_033; MVTEC_screw_train_normal_045; MVTEC_screw_train_normal_049; MVTEC_screw_train_normal_232
+SIM_3115,screw,2,train,normal,0.5889,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_034; MVTEC_screw_train_normal_103
+SIM_3117,screw,2,test,normal,0.6436,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_036; MVTEC_screw_train_normal_090
+SIM_3132,screw,2,train,normal,0.9815,4,pHash near-identical,Not Provided,MVTEC_screw_train_normal_053; MVTEC_screw_train_normal_173
+SIM_3146,screw,3,validation,normal,0.5127,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_067; MVTEC_screw_train_normal_142; MVTEC_screw_train_normal_261
+SIM_3155,screw,2,train,normal,0.56,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_076; MVTEC_screw_train_normal_141
+SIM_3170,screw,2,train,normal,0.7319,10,pHash near-identical,Not Provided,MVTEC_screw_train_normal_092; MVTEC_screw_train_normal_248
+SIM_3180,screw,2,train,normal,0.7024,10,pHash near-identical,Not Provided,MVTEC_screw_train_normal_102; MVTEC_screw_train_normal_316
+SIM_3256,screw,2,train,normal,0.5138,10,pHash near-identical,Not Provided,MVTEC_screw_train_normal_182; MVTEC_screw_test_normal_037
+SIM_3276,screw,2,validation,"normal, scratch_head",0.666,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_202; MVTEC_screw_test_scratch_head_003
+SIM_3284,screw,2,test,"normal, scratch_neck",0.6946,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_210; MVTEC_screw_test_scratch_neck_011
+SIM_3308,screw,2,train,"normal, scratch_neck",0.4048,12,pHash near-identical,Not Provided,MVTEC_screw_train_normal_235; MVTEC_screw_test_scratch_neck_016
+SIM_3610,tile,2,train,normal,0.9895,40,pHash and detail,Not Provided,MVTEC_tile_train_normal_065; MVTEC_tile_train_normal_205
+SIM_3639,tile,2,validation,"normal, rough",0.9564,30,pHash and detail,Not Provided,MVTEC_tile_train_normal_094; MVTEC_tile_test_rough_008
+SIM_3641,tile,2,test,"normal, rough",0.9716,24,pHash and detail,Not Provided,MVTEC_tile_train_normal_096; MVTEC_tile_test_rough_005
+SIM_3651,tile,2,train,"gray_stroke, normal",0.9388,46,pHash and detail,Not Provided,MVTEC_tile_train_normal_106; MVTEC_tile_test_gray_stroke_011
+SIM_3658,tile,2,train,"normal, rough",0.9765,18,pHash and detail,Not Provided,MVTEC_tile_train_normal_113; MVTEC_tile_test_rough_002
+SIM_3659,tile,2,train,"normal, rough",0.9591,28,pHash and detail,Not Provided,MVTEC_tile_train_normal_114; MVTEC_tile_test_rough_001
+SIM_3693,tile,2,validation,normal,0.9989,4,pHash near-identical,Not Provided,MVTEC_tile_train_normal_148; MVTEC_tile_train_normal_150
+SIM_3891,toothbrush,2,train,normal,0.9767,8,pHash near-identical,Not Provided,MVTEC_toothbrush_train_normal_006; MVTEC_toothbrush_train_normal_015
+SIM_3915,toothbrush,2,validation,normal,0.898,12,pHash near-identical,Not Provided,MVTEC_toothbrush_train_normal_031; MVTEC_toothbrush_train_normal_037
+SIM_3918,toothbrush,2,test,normal,0.8824,10,pHash near-identical,Not Provided,MVTEC_toothbrush_train_normal_034; MVTEC_toothbrush_test_normal_007
+SIM_3935,toothbrush,2,train,normal,0.8626,8,pHash near-identical,Not Provided,MVTEC_toothbrush_train_normal_052; MVTEC_toothbrush_train_normal_055
+SIM_4012,transistor,2,validation,normal,0.9322,24,pHash and detail,Not Provided,MVTEC_transistor_train_normal_029; MVTEC_transistor_train_normal_208
+SIM_4025,transistor,2,test,normal,0.9527,48,pHash and detail,Not Provided,MVTEC_transistor_train_normal_042; MVTEC_transistor_train_normal_205
+SIM_4031,transistor,2,train,normal,0.9253,60,pHash and detail,Not Provided,MVTEC_transistor_train_normal_048; MVTEC_transistor_train_normal_085
+SIM_4074,transistor,3,train,normal,0.925,54,"Detail (shifted photo), pHash and detail",Not Provided,MVTEC_transistor_train_normal_092; MVTEC_transistor_train_normal_190; MVTEC_transistor_train_normal_201
+SIM_4096,transistor,2,train,normal,0.9331,42,pHash and detail,Not Provided,MVTEC_transistor_train_normal_114; MVTEC_transistor_train_normal_197
+SIM_4101,transistor,2,train,normal,0.9328,56,pHash and detail,Not Provided,MVTEC_transistor_train_normal_119; MVTEC_transistor_train_normal_175
+SIM_4168,transistor,2,train,normal,0.9252,66,Detail (shifted photo),Not Provided,MVTEC_transistor_train_normal_187; MVTEC_transistor_train_normal_199
+SIM_4240,transistor,2,validation,normal,0.9261,64,Detail (shifted photo),Not Provided,MVTEC_transistor_test_normal_022; MVTEC_transistor_test_normal_037
+SIM_4241,transistor,2,test,normal,0.9284,52,pHash and detail,Not Provided,MVTEC_transistor_test_normal_023; MVTEC_transistor_test_normal_042
+SIM_4256,transistor,2,train,normal,0.9264,56,pHash and detail,Not Provided,MVTEC_transistor_test_normal_039; MVTEC_transistor_test_normal_047
+SIM_4277,transistor,2,train,misplaced,0.9621,72,Detail (shifted photo),Not Provided,MVTEC_transistor_test_misplaced_002; MVTEC_transistor_test_misplaced_003
+SIM_4285,wood,3,train,normal,0.9931,122,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_001; MVTEC_wood_train_normal_002; MVTEC_wood_train_normal_003
+SIM_4287,wood,2,validation,normal,0.9811,120,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_005; MVTEC_wood_train_normal_006
+SIM_4290,wood,4,train,normal,0.8943,106,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_009; MVTEC_wood_train_normal_010; MVTEC_wood_train_normal_011; MVTEC_wood_train_normal_012
+SIM_4296,wood,2,test,normal,0.9434,118,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_018; MVTEC_wood_train_normal_029
+SIM_4301,wood,2,train,normal,0.9937,124,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_023; MVTEC_wood_train_normal_024
+SIM_4311,wood,2,train,normal,0.9954,104,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_035; MVTEC_wood_train_normal_036
+SIM_4317,wood,2,train,normal,0.9937,122,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_042; MVTEC_wood_train_normal_043
+SIM_4329,wood,2,train,normal,0.9937,124,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_055; MVTEC_wood_train_normal_056
+SIM_4334,wood,2,train,normal,0.9937,138,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_061; MVTEC_wood_train_normal_063
+SIM_4338,wood,4,validation,normal,0.7959,114,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_066; MVTEC_wood_train_normal_067; MVTEC_wood_train_normal_068; MVTEC_wood_train_normal_069
+SIM_4344,wood,2,validation,normal,0.9934,112,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_075; MVTEC_wood_train_normal_076
+SIM_4351,wood,2,test,normal,0.9952,120,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_083; MVTEC_wood_train_normal_094
+SIM_4359,wood,3,train,normal,0.9956,112,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_091; MVTEC_wood_train_normal_092; MVTEC_wood_train_normal_093
+SIM_4363,wood,2,train,normal,0.9953,120,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_098; MVTEC_wood_train_normal_099
+SIM_4369,wood,2,train,normal,0.9933,108,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_105; MVTEC_wood_train_normal_106
+SIM_4373,wood,2,train,normal,0.9632,118,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_110; MVTEC_wood_train_normal_111
+SIM_4385,wood,2,train,normal,0.9964,128,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_123; MVTEC_wood_train_normal_124
+SIM_4396,wood,2,train,normal,0.9955,112,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_135; MVTEC_wood_train_normal_136
+SIM_4402,wood,2,validation,normal,0.7047,110,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_142; MVTEC_wood_train_normal_143
+SIM_4408,wood,2,test,normal,0.9937,118,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_149; MVTEC_wood_train_normal_160
+SIM_4409,wood,2,train,normal,0.9946,90,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_150; MVTEC_wood_train_normal_151
+SIM_4413,wood,4,test,normal,0.9879,98,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_155; MVTEC_wood_train_normal_156; MVTEC_wood_train_normal_157; MVTEC_wood_train_normal_158
+SIM_4417,wood,3,train,normal,0.9276,106,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_163; MVTEC_wood_train_normal_164; MVTEC_wood_train_normal_165
+SIM_4422,wood,3,train,normal,0.8261,110,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_170; MVTEC_wood_train_normal_171; MVTEC_wood_train_normal_172
+SIM_4424,wood,2,train,normal,0.7214,116,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_174; MVTEC_wood_train_normal_175
+SIM_4427,wood,2,train,normal,0.9222,124,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_178; MVTEC_wood_train_normal_179
+SIM_4432,wood,2,train,normal,0.9957,122,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_184; MVTEC_wood_train_normal_185
+SIM_4433,wood,2,validation,normal,0.9915,116,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_186; MVTEC_wood_train_normal_187
+SIM_4437,wood,2,test,normal,0.9902,118,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_191; MVTEC_wood_train_normal_202
+SIM_4438,wood,2,train,normal,0.9963,130,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_192; MVTEC_wood_train_normal_193
+SIM_4452,wood,2,train,normal,0.9942,112,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_208; MVTEC_wood_train_normal_209
+SIM_4456,wood,2,train,normal,0.9905,116,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_213; MVTEC_wood_train_normal_224
+SIM_4458,wood,2,train,normal,0.9948,110,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_215; MVTEC_wood_train_normal_216
+SIM_4466,wood,2,train,normal,0.9925,116,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_225; MVTEC_wood_train_normal_226
+SIM_4474,wood,2,validation,normal,0.7202,130,Detail (shifted photo),Not Provided,MVTEC_wood_train_normal_234; MVTEC_wood_train_normal_236
+SIM_4510,wood,2,test,normal,0.9939,130,Detail (shifted photo),Not Provided,MVTEC_wood_test_normal_005; MVTEC_wood_test_normal_006
+SIM_4515,wood,3,train,normal,0.9962,120,Detail (shifted photo),Not Provided,MVTEC_wood_test_normal_011; MVTEC_wood_test_normal_012; MVTEC_wood_test_normal_013
+SIM_4536,wood,3,train,"liquid, scratch",0.818,122,Detail (shifted photo),Not Provided,MVTEC_wood_test_liquid_005; MVTEC_wood_test_liquid_006; MVTEC_wood_test_scratch_001
+SIM_4562,zipper,3,train,normal,0.9931,118,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_002; MVTEC_zipper_train_normal_013; MVTEC_zipper_train_normal_230
+SIM_4565,zipper,2,train,normal,0.9663,120,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_005; MVTEC_zipper_train_normal_006
+SIM_4569,zipper,3,validation,normal,0.9937,106,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_010; MVTEC_zipper_train_normal_011; MVTEC_zipper_train_normal_012
+SIM_4582,zipper,2,validation,normal,0.9944,122,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_026; MVTEC_zipper_train_normal_027
+SIM_4583,zipper,2,test,normal,0.9943,118,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_028; MVTEC_zipper_train_normal_029
+SIM_4586,zipper,3,test,normal,0.9937,106,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_032; MVTEC_zipper_train_normal_033; MVTEC_zipper_train_normal_034
+SIM_4587,zipper,2,train,normal,0.9929,120,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_035; MVTEC_zipper_train_normal_046
+SIM_4589,zipper,2,train,normal,0.9955,90,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_037; MVTEC_zipper_train_normal_038
+SIM_4592,zipper,2,train,normal,0.9891,122,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_041; MVTEC_zipper_train_normal_042
+SIM_4597,zipper,2,train,normal,0.9619,108,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_048; MVTEC_zipper_train_normal_049
+SIM_4603,zipper,2,train,normal,0.9933,128,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_055; MVTEC_zipper_train_normal_056
+SIM_4613,zipper,2,validation,normal,0.9955,100,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_066; MVTEC_zipper_train_normal_067
+SIM_4617,zipper,2,test,normal,0.9937,120,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_071; MVTEC_zipper_train_normal_072
+SIM_4642,zipper,2,train,normal,0.9933,64,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_097; MVTEC_zipper_train_normal_098
+SIM_4666,zipper,2,train,normal,0.9914,92,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_122; MVTEC_zipper_train_normal_123
+SIM_4672,zipper,2,train,normal,0.9674,120,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_129; MVTEC_zipper_train_normal_130
+SIM_4676,zipper,2,train,normal,0.9888,100,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_134; MVTEC_zipper_train_normal_135
+SIM_4685,zipper,2,train,normal,0.9933,92,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_144; MVTEC_zipper_train_normal_145
+SIM_4690,zipper,3,train,normal,0.9825,116,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_150; MVTEC_zipper_train_normal_151; MVTEC_zipper_train_normal_152
+SIM_4705,zipper,3,train,normal,0.9939,78,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_167; MVTEC_zipper_train_normal_168; MVTEC_zipper_train_normal_169
+SIM_4717,zipper,2,validation,normal,0.9934,104,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_181; MVTEC_zipper_train_normal_182
+SIM_4718,zipper,2,test,normal,0.9954,64,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_183; MVTEC_zipper_train_normal_184
+SIM_4730,zipper,2,train,normal,0.9711,110,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_196; MVTEC_zipper_train_normal_198
+SIM_4732,zipper,2,train,normal,0.9931,136,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_199; MVTEC_zipper_train_normal_200
+SIM_4748,zipper,3,train,normal,0.9927,114,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_216; MVTEC_zipper_train_normal_217; MVTEC_zipper_train_normal_219
+SIM_4761,zipper,2,train,normal,0.9928,116,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_232; MVTEC_zipper_train_normal_233
+SIM_4764,zipper,2,train,normal,0.9892,136,Detail (shifted photo),Not Provided,MVTEC_zipper_train_normal_236; MVTEC_zipper_train_normal_237
+SIM_4850,zipper,2,validation,normal,0.9942,94,Detail (shifted photo),Not Provided,MVTEC_zipper_test_normal_015; MVTEC_zipper_test_normal_016
+SIM_4855,zipper,2,test,normal,0.9952,84,Detail (shifted photo),Not Provided,MVTEC_zipper_test_normal_021; MVTEC_zipper_test_normal_022
